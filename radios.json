@@ -1,0 +1,59 @@
+
+    {"FM": 
+
+    [
+        {
+            "nome": "Radio mix fm",
+            "frequencia": 1063,
+            "url": "https://26643.live.streamtheworld.com/MIXFM_SAOPAULOAAC.aac"
+        },
+        {
+            "nome": "89 a radio rock",
+            "frequencia": 890,
+            "url": "https://27353.live.streamtheworld.com/RADIO_89FMAAC.aac"
+        },
+        {
+            "nome": "nova brasil",
+            "frequencia": 897,
+            "url": "https://27393.live.streamtheworld.com/NOVABRASIL_SPAAC.aac"
+        },
+        {
+            "nome": "alpha fm",
+            "frequencia": 1017,
+            "url": "https://27393.live.streamtheworld.com/RADIO_ALPHAFMAAC.aac"
+        },
+        {
+            "nome": "cbn sp",
+            "frequencia": 905,
+            "url": "https://27323.live.streamtheworld.com/CBN_SP_SC"
+        },
+        {
+            "nome": "transamérica",
+            "frequencia": 1001,
+            "url": "https://27393.live.streamtheworld.com/RT_SP.mp3?dist=SITE-TRANSAMERICAFM"
+        }
+    ],
+
+    "AM": [
+        {
+            "nome": "Rádio Trianon AM 740",
+            "frequencia": 740,
+            "url": "https://shout25.crossradio.com.br:18014/stream"
+        },
+        {
+            "nome": "Rádio Gazeta AM 890",
+            "frequencia": 890,
+            "url": "https://shout25.crossradio.com.br:18006/1"
+        },
+        {
+            "nome": "Rádio Bandeirantes AM 840",
+            "frequencia": 840,
+            "url": "https://stm23.xcast.com.br:11284/stream"
+        },
+        {
+            "nome": "Rádio Imaculada AM 1490",
+            "frequencia": 1490,
+            "url": "https://caikron.com.br:8000/stream"
+        }
+    ]
+}
